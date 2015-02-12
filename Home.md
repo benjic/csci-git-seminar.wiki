@@ -2,14 +2,14 @@
 * [Week 1][1]
     * Disqussed methods of version control
     * Reviewed Delta vs Snapshot histories
-* [Week 2][2]
+* [Week 2]
     * Reviewed the stage
     * Commands
         * git status
         * git add
         * git commit
         * git diff
-* [Week 3][3]
+* [Week 3]
     * Review Configuration
         * Commands
             * git config
@@ -18,6 +18,4 @@
         * Talk about lineage
         * Commands
 
-[1]: week1
-[2]: week2
-[3]: week3
+[1]: Week 1
