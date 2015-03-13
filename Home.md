@@ -20,8 +20,22 @@
         * Review Commits
         * Talk about lineage
         * Commands
+* Week 5 - **No Class**
+* [Week 6][5]
+    * In class lab
+    * Simple Merge Conflicts
+    * Complicated Conflict
+* [Week 7][6]
+    * Reviewed Merge Command
+    * Reviewed Complicated Merge
+        * Looked at merge strategies
+        * Learned about events in merge process
+        * Learned how to prevent autocommits
+        * Learned how to abort a merge
 
 [1]: Week-1
 [2]: Week-2
 [3]: Week-3
+[5]: Week-6
+[6]: Week-7
 [4]: files/syllabus.pdf
