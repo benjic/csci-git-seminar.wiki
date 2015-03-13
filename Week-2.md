@@ -11,4 +11,4 @@ Explored the stage
 [Notes][1]
 
 [1]: https://github.com/benjic/csci-git-seminar/blob/master/notes/week2.md
-[2]: Week-2_shell.md
+[2]: files/week2.shell.txt
